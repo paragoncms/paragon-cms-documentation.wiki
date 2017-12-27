@@ -1,6 +1,6 @@
 # Overview
 
-Paragon CMS is a complete hosted environment for building, managing and deploying web sites.
+Paragon CMS is a complete hosted environment for building, managing and deploying advanced web sites.
 
 Paragon has two principal web applications:
 
