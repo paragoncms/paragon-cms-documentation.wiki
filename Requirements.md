@@ -5,3 +5,5 @@ To create an account on Amazon AWS you can go to the [AWS Console](https://aws.a
 To create an account on Github you can go to [Github](https://github.com/join)
 
 S3 and Cloudfront have costs associated with them for hosting and serving data. Please review how Amazon charges for these services prior to using these features on Paragon. It is possible to host local file images and content at no charge but we recommend using Amazon CloudFront to achieve the best performance on your sites.
+
+[[Domains]] ...
