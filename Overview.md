@@ -7,3 +7,5 @@ Paragon has two principal web applications:
 
 The accounts module is where you manage your domains and environments. The manager is where you manage content and source code for an individual _environment_.
 
+[[Requirements]] ...
+
