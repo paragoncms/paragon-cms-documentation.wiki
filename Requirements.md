@@ -1,5 +1,3 @@
-# Requirements
-
 Paragon CMS is leveraged by several Amazon AWS services and Github. To use Paragon you will need to have a registered user account for both of these services. Accounts on these services are free or very low cost depending on how you use them. Paragon relies on Amazon CloudFront and S3 services.
 
 To create an account on Amazon AWS you can go to the [AWS Console](https://aws.amazon.com/).
